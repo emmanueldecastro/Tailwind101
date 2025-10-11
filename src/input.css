@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+.places{
+    @apply bg-purple-300 text-center p-1.5 rounded  m-1
+}
+
+.name{
+    @apply md:text-3xl lg:text-4xl xl:text-5xl font-extrabold text-purple-500 tracking-wide font-serif mb-4 text-2xl
+}
+
+.des{
+    @apply md:text-lg lg:text-xl xl:text-2xl underline decoration-4 decoration-purple-500 underline-offset-1 decoration-solid 
+}
